@@ -71,6 +71,17 @@ Am schluss hatte ich keine Zeit mehr übrig und ich konnte nicht mehr am Cisco k
 #### Tagesreflexion
 Heute habe ich alle meine Ziele erreichen können, ich hatte am anfang beim C# Kurs auf w3 schools alles bis "OOP" abgeschlossen, dann den SQL Kurs repetiert, und mit andrei, Jonathan am projekt weitergearbeuitet.
 
+
+### Planung 27.11.2026
+- [X] ...Beim C# Kurs auf W3 Schools weiterarbeiten und mindestens den Abschnitt "Properties" Abschlissen...
+- [X] ...Den SQL Kurs weiterarbeiten und die ersten paar Abschnitte abschliessen...
+- [X] ...Mit Andrei und Jonathan an unserem Projekt (Gym Manager) weiterarbeiten und eventuell schon abgeben...
+- [X] ...Am Cisco Kurs weiterarbeiten, falls noch zeit übrig ist...
+
+
+#### Tagesreflexion
+
+
 ## Lernperiode Reflexion
 <!--
 

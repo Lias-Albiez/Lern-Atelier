@@ -83,7 +83,7 @@ Heute habe ich alle meine Ziele erreichen können, ich hatte am anfang beim C# K
 Heute habe ich alle meine Ziele erreichen können, ich hatte am anfang beim C# Kurs auf w3 schools alles bis "Properties" abgeschlossen, dann an dem SQL Kurs Die ersten Abschnitte gemacht, und mit andrei, Jonathan am projekt weitergearbeuitet.
 
 
-### Planung 27.11.2026
+### Planung 04.12.2026
 - [X] ...Beim C# Kurs auf W3 Schools weiterarbeiten und mindestens den Abschnitt "Interface" Abschlissen...
 - [X] ...Den SQL Kurs weiterarbeiten und die ersten paar Abschnitte abschliessen...
 - [X] ...Am Modul 162 weiterarbeiten, da ich dort ein wenig hintendrein bin...
@@ -91,7 +91,7 @@ Heute habe ich alle meine Ziele erreichen können, ich hatte am anfang beim C# K
 
 
 #### Tagesreflexion
-Heute habe ich alle meine Ziele erreichen können, ich hatte am anfang beim C# Kurs auf w3 schools alles bis "Properties" abgeschlossen, dann an dem SQL Kurs Die ersten Abschnitte gemacht, und mit andrei, Jonathan am projekt weitergearbeuitet.
+Heute habe ich alle meine Ziele erreichen können, ich hatte am anfang beim C# Kurs auf w3 schools alles bis "Properties" abgeschlossen, dann an dem SQL Kurs Die ersten Abschnitte gemacht, das ging ebenfalls gut, und dann havbe ich noch 2 Arbeitsblätter für das Modul 162 gamacht.
 
 
 ## Lernperiode Reflexion
